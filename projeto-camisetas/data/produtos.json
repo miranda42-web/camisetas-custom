@@ -1,0 +1,58 @@
+[
+  {
+    "id": "c01",
+    "titulo": "Estampa Cyberpunk Code",
+    "categoria": "Geek",
+    "resumo": "Estampa estilizada com linhas de código e iluminação neon futurista.",
+    "imagem": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=400"
+  },
+  {
+    "id": "c02",
+    "titulo": "Gato Samurai Katana",
+    "categoria": "Animes",
+    "resumo": "Ilustração oriental no estilo Ukiyo-e de um gato guerreiro samurai.",
+    "imagem": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400"
+  },
+  {
+    "id": "c03",
+    "titulo": "Coffee & Syntax Error",
+    "categoria": "Geek",
+    "resumo": "Design minimalista dedicado a programadores movidos a café.",
+    "imagem": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400"
+  },
+  {
+    "id": "c04",
+    "titulo": "Linha Minimalista Rosto",
+    "categoria": "Minimalista",
+    "resumo": "Arte abstrata contínua em linha única formando um perfil humano.",
+    "imagem": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400"
+  },
+  {
+    "id": "c05",
+    "titulo": "Cassete Retrô 80s",
+    "categoria": "Música",
+    "resumo": "Fita cassete vintage com cores vibrantes no estilo synthwave.",
+    "imagem": "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?w=400"
+  },
+  {
+    "id": "c06",
+    "titulo": "Astronauta Floating",
+    "categoria": "Geek",
+    "resumo": "Astronauta a flutuar no espaço segurando balões de planetas.",
+    "imagem": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=400"
+  },
+  {
+    "id": "c07",
+    "titulo": "Onda de Kanagawa Anime",
+    "categoria": "Animes",
+    "resumo": "Reinterpretação da grande onda japonesa com elementos de mangá.",
+    "imagem": "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?w=400"
+  },
+  {
+    "id": "c08",
+    "titulo": "Vinil & Rock 'n' Roll",
+    "categoria": "Música",
+    "resumo": "Disco de vinil clássico envolto por elementos da cultura Rock.",
+    "imagem": "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?w=400"
+  }
+]

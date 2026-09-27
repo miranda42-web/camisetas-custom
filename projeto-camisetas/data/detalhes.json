@@ -1,0 +1,58 @@
+{
+  "c01": {
+    "preco": "R$ 79,90",
+    "tecido": "100% Algodão Pima 30.1 Penteado",
+    "tecnica": "Impressão Digital (DTG)",
+    "tamanhos": ["P", "M", "G", "GG", "XGG"],
+    "descricaoCompleta": "A estampa Cyberpunk Code é produzida com tinta à base de água de altíssima durabilidade. Não rachar nem desbota nas lavagens. Modelagem street confortável."
+  },
+  "c02": {
+    "preco": "R$ 84,90",
+    "tecido": "100% Algodão Orgânico",
+    "tecnica": "Serigrafia / Silk-screen 4 cores",
+    "tamanhos": ["PP", "P", "M", "G", "GG"],
+    "descricaoCompleta": "Ilustração vetorial em alta definição impressa sobre tecido super macio pré-encolhido."
+  },
+  "c03": {
+    "preco": "R$ 69,90",
+    "tecido": "Algodão 30.1 Penteado",
+    "tecnica": "Impressão Digital (DTG)",
+    "tamanhos": ["P", "M", "G", "GG"],
+    "descricaoCompleta": "Ideal para o dia a dia de trabalho remoto e estudos. Corte reto unissex com gola reforçada."
+  },
+  "c04": {
+    "preco": "R$ 74,90",
+    "tecido": "100% Algodão Sustentável",
+    "tecnica": "Bordado de Alta Precisão",
+    "tamanhos": ["P", "M", "G"],
+    "descricaoCompleta": "Estampa em arte de linha delicada e minimalista. Perfeita para composições casuais elegantes."
+  },
+  "c05": {
+    "preco": "R$ 79,90",
+    "tecido": "100% Algodão Premium",
+    "tecnica": "Impressão Digital (DTG)",
+    "tamanhos": ["P", "M", "G", "GG"],
+    "descricaoCompleta": "Nostalgia dos anos 80 numa peça confortável e resistente ao tempo."
+  },
+  "c06": {
+    "preco": "R$ 89,90",
+    "tecido": "100% Algodão Pima",
+    "tecnica": "Impressão Digital (DTG)",
+    "tamanhos": ["P", "M", "G", "GG", "XGG"],
+    "descricaoCompleta": "Uma das artes mais vendidas. Cores vivas e toque zero sobre o tecido."
+  },
+  "c07": {
+    "preco": "R$ 84,90",
+    "tecido": "Algodão 30.1 Penteado",
+    "tecnica": "Serigrafia Premium",
+    "tamanhos": ["PP", "P", "M", "G", "GG"],
+    "descricaoCompleta": "A união entre a arte clássica japonesa e a cultura pop oriental."
+  },
+  "c08": {
+    "preco": "R$ 74,90",
+    "tecido": "100% Algodão Vintage",
+    "tecnica": "Silk-screen com Efeito Desgastado",
+    "tamanhos": ["P", "M", "G", "GG"],
+    "descricaoCompleta": "Toque aveludado com estampa estilo lavada que confere visual roqueiro autêntico."
+  }
+}
