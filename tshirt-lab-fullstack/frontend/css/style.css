@@ -1,0 +1,35 @@
+body {
+  background-color: #f4f6f9;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+.card-img-top {
+  height: 210px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-estampa {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card-estampa:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.08);
+}
+
+/* Foco visível para acessibilidade (Critério F7) */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid #ffc107;
+  outline-offset: 2px;
+}
