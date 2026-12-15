@@ -36,6 +36,14 @@ const encerrarSessao = (mensagem = null) => {
   }
 };
 
+// Escapa texto vindo da API antes de inserir via innerHTML (evita XSS)
+const escaparHtml = (texto) => String(texto ?? '')
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;')
+  .replace(/'/g, '&#39;');
+
 // Alertas visuais amigáveis na tela
 const exibirAlerta = (mensagem, tipo = 'info') => {
   alertaGlobal.className = `alert alert-${tipo} alert-dismissible fade show`;
@@ -132,22 +140,22 @@ const renderizarCards = (estampas) => {
       ? `
         <div class="d-flex gap-2 mt-2 pt-2 border-top">
           <button type="button" class="btn btn-outline-primary btn-sm flex-fill" onclick="abrirModalEditar(${item.id})">Editar</button>
-          <button type="button" class="btn btn-outline-danger btn-sm flex-fill" onclick="excluirEstampa(${item.id}, '${item.titulo.replace(/'/g, "\'")}')">Excluir</button>
+          <button type="button" class="btn btn-outline-danger btn-sm flex-fill" data-titulo="${escaparHtml(item.titulo)}" onclick="excluirEstampa(${item.id}, this.dataset.titulo)">Excluir</button>
         </div>
       `
       : '';
 
     col.innerHTML = `
       <article class="card h-100 shadow-sm card-estampa">
-        <img src="${item.imagem}" class="card-img-top" alt="Estampa ${item.titulo}">
+        <img src="${escaparHtml(item.imagem)}" class="card-img-top" alt="Estampa ${escaparHtml(item.titulo)}">
         <div class="card-body d-flex flex-column">
           <div class="d-flex justify-content-between align-items-center mb-2">
-            <span class="badge bg-dark">${item.categoria}</span>
+            <span class="badge bg-dark">${escaparHtml(item.categoria)}</span>
             <span class="fw-bold text-success">${precoFormatado}</span>
           </div>
-          <h3 class="card-title h5">${item.titulo}</h3>
-          <p class="card-text text-muted small flex-grow-1">${item.resumo}</p>
-          <p class="text-secondary small mb-2">Criado por: <strong>${item.criador_nome}</strong></p>
+          <h3 class="card-title h5">${escaparHtml(item.titulo)}</h3>
+          <p class="card-text text-muted small flex-grow-1">${escaparHtml(item.resumo)}</p>
+          <p class="text-secondary small mb-2">Criado por: <strong>${escaparHtml(item.criador_nome)}</strong></p>
           <button type="button" class="btn btn-warning btn-sm fw-semibold w-100" onclick="verDetalhes(${item.id})">
             Ver Detalhes
           </button>
@@ -177,14 +185,14 @@ const verDetalhes = async (id) => {
 
     document.getElementById('modalDetalhesLabel').textContent = item.titulo;
     corpoDetalhes.innerHTML = `
-      <img src="${item.imagem}" alt="Estampa ${item.titulo}" class="img-fluid rounded mb-3 w-100" style="max-height: 250px; object-fit: cover;">
+      <img src="${escaparHtml(item.imagem)}" alt="Estampa ${escaparHtml(item.titulo)}" class="img-fluid rounded mb-3 w-100" style="max-height: 250px; object-fit: cover;">
       <div class="d-flex justify-content-between align-items-center mb-2">
-        <span class="badge bg-dark fs-6">${item.categoria}</span>
+        <span class="badge bg-dark fs-6">${escaparHtml(item.categoria)}</span>
         <span class="fs-4 fw-bold text-success">${precoFormatado}</span>
       </div>
-      <p class="mt-3">${item.resumo}</p>
+      <p class="mt-3">${escaparHtml(item.resumo)}</p>
       <hr>
-      <p class="small text-muted mb-0">Cadastrado por: <strong>${item.criador_nome}</strong></p>
+      <p class="small text-muted mb-0">Cadastrado por: <strong>${escaparHtml(item.criador_nome)}</strong></p>
     `;
   } catch (error) {
     modalDetalhes.hide();
