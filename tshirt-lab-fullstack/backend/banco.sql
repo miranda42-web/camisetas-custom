@@ -31,7 +31,7 @@ CREATE TABLE estampas (
 
 -- Usuário padrão para testes (E-mail: admin@tshirtlab.com | Senha: 123456)
 INSERT INTO usuarios (nome, email, senha_hash) VALUES
-('João Pedro Miranda Araújo', 'admin@tshirtlab.com', '$2b$10$wT.1S1y8Z0f5L/Z9zG6Q7.5U6I4X2mY3nN8vP9qR0sT1uV2wX3yZa');
+('João Pedro Miranda Araújo', 'admin@tshirtlab.com', '$2b$10$bWzsIrurrIs.HM6FNXucLOTfRvDYyYdP60cpc6lyk/hlHLsBSYkki');
 
 -- Registros iniciais vinculados ao usuario_id = 1
 INSERT INTO estampas (titulo, categoria, preco, resumo, imagem, usuario_id) VALUES
